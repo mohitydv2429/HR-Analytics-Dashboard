@@ -1,5 +1,5 @@
 # HR-Analytics-Dashboard
-## Dashboard Preview<img width="609" height="344" alt="HR Dashboard project powerbi" src="https://github.com/user-attachments/assets/02d701fa-f4de-4c10-ae2d-57731ed2f4cd" />
+## <img width="609" height="344" alt="HR Dashboard project powerbi" src="https://github.com/user-attachments/assets/02d701fa-f4de-4c10-ae2d-57731ed2f4cd" />
 
 
 
